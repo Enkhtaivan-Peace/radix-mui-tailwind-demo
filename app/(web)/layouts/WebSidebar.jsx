@@ -1,6 +1,6 @@
 async function WebSidebar() {
   return (
-    <div>WebSidebar</div>
+    <aside className="p-10">WebSidebar</aside>
   )
 }
 

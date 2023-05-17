@@ -1,7 +1,6 @@
 import { Inter } from 'next/font/google'
 import WebLayout from './layouts'
-import '../globals.css'
-// import { getData } from 'a/common/fetcher/crud'
+import '../styles/globals.css'
 
 const inter = Inter({ subsets: ['latin'] })
 

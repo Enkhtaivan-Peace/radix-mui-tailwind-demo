@@ -1,6 +1,6 @@
 async function WebContent({ children }) {
   return (
-    <div>{ children }</div>
+    <div className="w-full p-10">{ children }</div>
   )
 }
 

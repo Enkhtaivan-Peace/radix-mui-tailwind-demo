@@ -15,7 +15,6 @@
     --background-end-rgb: 0, 0, 0;
   }
 }
-
-body {
-  color: rgb(var(--foreground-rgb));
-}
+@import 'css_modules/_main.css';
+@import 'css_modules/_string.css';
+@import 'css_modules/_containers.css';

@@ -1,6 +1,6 @@
 async function WebHeader() {
   return (
-    <div>WebHeader</div>
+    <header className=" bg-slate-300">WebHeader</header>
   )
 }
 

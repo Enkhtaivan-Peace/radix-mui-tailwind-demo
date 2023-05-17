@@ -1,6 +1,6 @@
 async function WebFooter() {
   return (
-    <div>WebFooter</div>
+    <footer className=" bg-slate-100">WebFooter</footer>
   )
 }
 
