@@ -1,6 +1,17 @@
 'use client'
-function error() {
+import { useEffect } from "react"
+
+
+function Error({ error, reset }) {
+
+    useEffect(() => {
+        console.error(error);
+    },[error])
   return (
-    <div>error</div>
+    <div>
+         <h2>Something went wrong!</h2>
+        <button onClick={ () => reset() }>Try again</button>
+    </div>
   )
 }
+export default Error
