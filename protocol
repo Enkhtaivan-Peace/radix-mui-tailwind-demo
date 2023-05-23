@@ -1,1 +1,8 @@
 MATERIAL UI THEME CREATOR ГЭЖ БАЙДАГ
+
+npx prisma init --datasource-provider postgresql
+npx prisma migrate dev --name init
+npx prisma migrate reset   / бааз устгана /  дараа нь npx prisma migrate dev 
+
+npx prisma db pull
+npx prisma studio

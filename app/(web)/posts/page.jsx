@@ -1,4 +1,6 @@
-import PostList from './PostList'
+import LoadMore from './LoadMore'
+import PostList from './PostListClient'
+import PostListServer from './PostListServer'
 
 export const metadata = {
     title: 'Posts',
@@ -7,10 +9,13 @@ export const metadata = {
 async function PostsPage() {
     const data = await getPosts()
     
+    
   return (
     <div>
         <h3>PostsPage:</h3>
-        <PostList  data={data} />
+        {/* <PostList  data={data} /> */}
+        <PostListServer data ={data} />
+        <LoadMore />
     </div>    
   )
 }
