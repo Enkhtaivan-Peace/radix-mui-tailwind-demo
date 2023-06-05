@@ -1,8 +1,8 @@
 'use client'
 import React from 'react'
-import AdminHeader from 'a/app/admin/layouts/AdminHeader'
-import AdminFooter from 'a/app/admin/layouts/AdminFooter'
-import AdminSidebar from 'a/app/admin/layouts/AdminSidebar'
+import AdminHeader from 'a/app/admin/layouts/adminHeader/AdminHeader'
+import AdminFooter from 'a/app/admin/layouts/adminFooter/AdminFooter'
+import AdminSidebar from 'a/app/admin/layouts/adminSidebar/AdminSidebar'
 import AdminContent from 'a/app/admin/layouts/AdminContent'
 import CssBaseline from '@mui/material/CssBaseline';
 import { ThemeProvider } from '@emotion/react'
@@ -22,8 +22,8 @@ function Layouts({children}) {
             <AdminContent>
                 {children}
             </AdminContent>
-        </Box>  
-        <AdminFooter />
+        </Box>   
+       <AdminFooter /> 
     </ThemeProvider>
   )
 }

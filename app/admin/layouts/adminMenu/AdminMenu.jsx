@@ -2,7 +2,7 @@
 import React, { useState } from 'react'
 import { Menu } from '@mui/icons-material'
 import { MenuItem } from '@mui/material';
-import MuiLink from '../../../components/adminUi/MuiLink';
+import MuiLink from '../../../../components/adminUi/MuiLink';
 function AdminMenu({ items }) {
     console.log('items', items)
     const [anchorElNav, setAnchorElNav] = useState(null);

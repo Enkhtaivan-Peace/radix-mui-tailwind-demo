@@ -1,11 +1,9 @@
 'use client'
 import React from 'react'
 import { Inter } from 'next/font/google'
-
 import { AdminGlobalProvider } from 'a/common/global/useAdminContext'
-
-import './admin.css'
 import AdminLayouts from './layouts'
+import './admin.css'
 const inter = Inter({ subsets: ['latin'] })
 export const metadata = {
   title: 'admin dashboard',

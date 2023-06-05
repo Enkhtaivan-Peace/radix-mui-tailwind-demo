@@ -5,6 +5,7 @@ import { Typography } from '@mui/material'
 function AdminLandingPage() {
   return (
     <div>
+      <h2>Admin home page</h2>
       <h1>Header texts: </h1>
       <Typography variant='h3'>Responsive h3</Typography>
       <Typography variant='h4'>Responsive h4</Typography>

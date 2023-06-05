@@ -5,7 +5,6 @@ import { useState } from 'react'
 
 function UsersPage() {
     useSocket('http://localhost:8000')
-    const [] = useState
   return (
     <div>UsersPage</div>
   )
