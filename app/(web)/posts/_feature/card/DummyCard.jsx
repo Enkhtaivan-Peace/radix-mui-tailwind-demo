@@ -1,9 +1,8 @@
-import MainCard from 'a/components/webUi/card/Card'
-import Div from 'a/components/webUi/div/Div'
 import { excerpt } from 'a/utils/string'
 import Image from 'next/image'
 import Link from 'next/link'
 import React from 'react'
+import MainCard from 'a/app/(web)/@components/card/Card'
 
 function DummyCard(props) {
     const { title, description, thumbnail, id } = props

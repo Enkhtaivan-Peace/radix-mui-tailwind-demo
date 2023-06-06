@@ -1,4 +1,4 @@
-import MainCard from 'a/components/webUi/card/Card'
+import MainCard from 'a/app/(web)/@components/card/Card'
 import { excerpt } from 'a/utils/string'
 import Image from 'next/image'
 import Link from 'next/link'

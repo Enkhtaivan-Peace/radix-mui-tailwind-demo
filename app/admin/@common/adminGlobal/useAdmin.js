@@ -1,5 +1,5 @@
 import React from 'react'
-import { themeTypes } from '../style/theme/themeTypes'
+import { themeTypes } from '../theme/themeTypes'
 import { useAdminGlobalContext } from './useAdminContext'
 
 function useAdminGlobal() {

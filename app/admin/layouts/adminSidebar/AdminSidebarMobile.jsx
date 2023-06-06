@@ -1,5 +1,5 @@
 'use client'
-import useGlobal from 'a/common/global/useAdminGlobal'
+import useGlobal from 'a/app/admin/@common/adminGlobal/useAdmin'
 import React from 'react'
 import { 
   Drawer, 

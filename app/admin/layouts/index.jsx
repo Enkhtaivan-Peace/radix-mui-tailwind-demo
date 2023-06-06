@@ -6,9 +6,9 @@ import AdminSidebar from 'a/app/admin/layouts/adminSidebar/AdminSidebar'
 import AdminContent from 'a/app/admin/layouts/AdminContent'
 import CssBaseline from '@mui/material/CssBaseline';
 import { ThemeProvider } from '@emotion/react'
-import { lightTheme, darkTheme } from 'a/common/style'
-import { useAdminGlobalContext } from 'a/common/global/useAdminContext'
-import { themeTypes } from 'a/common/style/theme/themeTypes'
+import { lightTheme, darkTheme } from '../@common/theme'
+import { useAdminGlobalContext } from 'a/app/admin/@common/adminGlobal/useAdminContext'
+import { themeTypes } from '../@common/theme/themeTypes'
 import { Box } from '@mui/material'
 function Layouts({children}) {
     const { theme } = useAdminGlobalContext()

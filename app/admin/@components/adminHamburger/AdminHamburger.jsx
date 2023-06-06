@@ -1,7 +1,7 @@
 import React from 'react'
 import IconButton from '@mui/material/IconButton';
 import MenuIcon from '@mui/icons-material/Menu';
-import useAdminGlobal from 'a/common/global/useAdminGlobal';
+import useAdminGlobal from 'a/app/admin/@common/adminGlobal/useAdmin';
 
 function AdminHamburger() {
     const { toggleSidebar } = useAdminGlobal()

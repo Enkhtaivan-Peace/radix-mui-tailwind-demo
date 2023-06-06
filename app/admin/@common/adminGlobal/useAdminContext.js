@@ -2,7 +2,7 @@
  * @createdBy Phill Anderson 2023/5/16
  */
 import React, { createContext, useState, useContext } from "react";
-import { themeTypes } from "../style/theme/themeTypes";
+import { themeTypes } from "../theme/themeTypes";
 export const AdminGlobalContext = createContext({});
 
 export const AdminGlobalProvider = ({ children }) => {

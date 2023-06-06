@@ -1,6 +1,5 @@
-import Wrapper from 'a/components/webUi/containers/Wrapper'
+import Wrapper from 'app/(web)/@components/containers/Wrapper'
 import DummyCard from './_feature/card/DummyCard'
-import PostCard from './_feature/card/PostCard'
 function PostListServer({ data }) {
     const posts = data.products
     async function handleLimit() {
