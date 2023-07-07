@@ -1,7 +1,7 @@
-import WebContent from './WebContent'
-import WebFooter from './WebFooter'
-import WebHeader from './WebHeader'
-import WebSidebar from './WebSidebar'
+import WebContent from './webContent/WebContent'
+import WebFooter from './webFooter/WebFooter'
+import WebHeader from './webHeader/WebHeader'
+import WebSidebar from './webSidebar/WebSidebar'
 
 async function WebLayout({ children }) {
    

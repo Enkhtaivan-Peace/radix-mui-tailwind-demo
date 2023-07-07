@@ -1,6 +1,6 @@
-import LoadMore from './LoadMore'
-import PostList from './PostListClient'
-import PostListServer from './PostListServer'
+
+import PostListClient from './PostListClient'
+// import { PostProvider } from './_feature/usePostContext'
 
 export const metadata = {
     title: 'Posts',
@@ -8,21 +8,20 @@ export const metadata = {
 }
 async function PostsPage() {
     const data = await getPosts()
-    
-    
+   
   return (
-    <div>
-        <h3>PostsPage:</h3>
-        {/* <PostList  data={data} /> */}
-        <PostListServer data ={data} />
-        <LoadMore />
-    </div>    
+    // <PostProvider>
+        <div>
+            <h3>PostsPage:</h3>
+            <PostListClient data={data} />
+        </div>   
+    // </PostProvider> 
   )
 }
 //ssr data fetch 
 export const getPosts = async () => {
     // const res = await fetch('https://jsonplaceholder.typicode.com/posts', { cache: 'no-store', })
-    const res = await fetch('https://dummyjson.com/products?limit='+ 10)
+    const res = await fetch('https://dummyjson.com/products?limit='+ 10, {next: { tags: ['posts'] }})
     if(!res.ok) throw new Error('Failed to fetch data')
     return res.json()
 }

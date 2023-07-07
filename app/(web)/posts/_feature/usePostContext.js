@@ -6,12 +6,15 @@ import React, { createContext, useState, useContext } from "react";
 const PostContext = createContext({});
 
 const PostProvider = ({ children }) => {
-  const [ activeSubpageIdx, setActiveSubpageIdx ] = useState(0)  
+    const [ morePosts, setMorePosts ] = useState([])  
+    const [ skip, setSkip ] = useState(10)
   return (
     <PostContext.Provider
       value={{
-        activeSubpageIdx, 
-        setActiveSubpageIdx,
+        morePosts,
+        setMorePosts,
+        skip, 
+        setSkip
       }}
     >
       {children}
@@ -19,6 +22,6 @@ const PostProvider = ({ children }) => {
   );
 };
 
-const useSubpageContext = () => useContext(PostContext);
+const usePostCtx = () => useContext(PostContext);
 
-export { PostContext, PostProvider, useSubpageContext };
+export { PostContext, PostProvider, usePostCtx };
